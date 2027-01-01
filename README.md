@@ -26,8 +26,7 @@ I'm a fullstack developer based in **Kigali, Rwanda**, passionate about building
 
 ## 🌱 Currently Learning
 
-> ⚙️ *Updating this soon with what I'm exploring next!*
-
+> 🏛️ **Software Architecture**: learning how to structure applications so they stay maintainable, testable and scalable as they grow.
 ---
 
 ## 📊 GitHub Stats
